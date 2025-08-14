@@ -5,7 +5,7 @@ warnings.filterwarnings("ignore")
 
 class Config:
     # OpenAI Ayarları
-    OPENAI_API_KEY = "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"  # Buraya geçerli API anahtarınızı girin
+    OPENAI_API_KEY = "enter your openai key"  # Buraya geçerli API anahtarınızı girin
     OPENAI_MODEL = "gpt-3.5-turbo"
     OPENAI_TIMEOUT = 30
     OPENAI_MAX_TOKENS = 1500
